@@ -1,0 +1,7 @@
+* text=auto
+*.ps1 text eol=crlf
+*.png binary
+*.ico binary
+*.exe binary
+*.apk binary
+shared-ui/** -text

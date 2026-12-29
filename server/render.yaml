@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pulsedesk-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node relay-server.js
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 10000
